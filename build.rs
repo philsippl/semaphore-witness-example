@@ -1,3 +1,3 @@
 fn main() {
-    witness::generate::build_witness();
+    witness::generate::build_witness().unwrap();
 }
