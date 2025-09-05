@@ -1,0 +1,328 @@
+   Compiling witness v0.2.0 (/Users/ps/scm/github/philsippl/circom-witness-rs)
+warning: unused import: `cmp::min`
+ --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:4:11
+  |
+4 | use std::{cmp::min, ptr, sync::Mutex};
+  |           ^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` on by default
+
+warning: unused variable: `c`
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/graph.rs:298:32
+    |
+298 |             Node::MontConstant(c) => unimplemented!("should not be used"),
+    |                                ^ help: if this is intentional, prefix it with an underscore: `_c`
+    |
+    = note: `#[warn(unused_variables)]` on by default
+
+warning: constant `INV` is never used
+ --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:9:11
+  |
+9 | pub const INV: u64 = 14042775128853446655;
+  |           ^^^
+  |
+  = note: `#[warn(dead_code)]` on by default
+
+warning: constant `R` is never used
+  --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:11:11
+   |
+11 | pub const R: U256 = uint!(0x0e0a77c19a07df2f666ea36f7879462e36fc76959f60cd29ac96341c4ffffffb_U256);
+   |           ^
+
+warning: function `print_eval` is never used
+  --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:20:8
+   |
+20 | pub fn print_eval() {
+   |        ^^^^^^^^^^
+
+warning: function `get_graph` is never used
+  --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:43:8
+   |
+43 | pub fn get_graph() -> Vec<Node> {
+   |        ^^^^^^^^^
+
+warning: function `get_values` is never used
+  --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:47:8
+   |
+47 | pub fn get_values() -> Vec<U256> {
+   |        ^^^^^^^^^^
+
+warning: function `undefined` is never used
+  --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:51:8
+   |
+51 | pub fn undefined(i: usize) -> FrElement {
+   |        ^^^^^^^^^
+
+warning: function `constant` is never used
+  --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:55:8
+   |
+55 | pub fn constant(c: U256) -> FrElement {
+   |        ^^^^^^^^
+
+warning: function `input` is never used
+  --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:69:8
+   |
+69 | pub fn input(i: usize, value: U256) -> FrElement {
+   |        ^^^^^
+
+warning: function `Fr_mul` is never used
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:103:8
+    |
+103 | pub fn Fr_mul(to: *mut FrElement, a: *const FrElement, b: *const FrElement) {
+    |        ^^^^^^
+
+warning: function `create_vec` is never used
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:133:8
+    |
+133 | pub fn create_vec(len: usize) -> Vec<FrElement> {
+    |        ^^^^^^^^^^
+
+warning: function `create_vec_u32` is never used
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:137:8
+    |
+137 | pub fn create_vec_u32(len: usize) -> Vec<u32> {
+    |        ^^^^^^^^^^^^^^
+
+warning: function `generate_position_array` is never used
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:141:8
+    |
+141 | pub fn generate_position_array(
+    |        ^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: function `Fr_toInt` is never used
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:158:15
+    |
+158 | pub unsafe fn Fr_toInt(a: *const FrElement) -> i64 {
+    |               ^^^^^^^^
+
+warning: function `print` is never used
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:171:15
+    |
+171 | pub unsafe fn print(a: *const FrElement) {
+    |               ^^^^^
+
+warning: function `Fr_isTrue` is never used
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:175:8
+    |
+175 | pub fn Fr_isTrue(a: *mut FrElement) -> bool {
+    |        ^^^^^^^^^
+
+warning: function `Fr_eq` is never used
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:188:15
+    |
+188 | pub unsafe fn Fr_eq(to: *mut FrElement, a: *const FrElement, b: *const FrElement) {
+    |               ^^^^^
+
+warning: function `Fr_neq` is never used
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:192:15
+    |
+192 | pub unsafe fn Fr_neq(to: *mut FrElement, a: *const FrElement, b: *const FrElement) {
+    |               ^^^^^^
+
+warning: function `Fr_lt` is never used
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:196:15
+    |
+196 | pub unsafe fn Fr_lt(to: *mut FrElement, a: *const FrElement, b: *const FrElement) {
+    |               ^^^^^
+
+warning: function `Fr_gt` is never used
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:200:15
+    |
+200 | pub unsafe fn Fr_gt(to: *mut FrElement, a: *const FrElement, b: *const FrElement) {
+    |               ^^^^^
+
+warning: function `Fr_leq` is never used
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:204:15
+    |
+204 | pub unsafe fn Fr_leq(to: *mut FrElement, a: *const FrElement, b: *const FrElement) {
+    |               ^^^^^^
+
+warning: function `Fr_geq` is never used
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:208:15
+    |
+208 | pub unsafe fn Fr_geq(to: *mut FrElement, a: *const FrElement, b: *const FrElement) {
+    |               ^^^^^^
+
+warning: function `Fr_lor` is never used
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:212:15
+    |
+212 | pub unsafe fn Fr_lor(to: *mut FrElement, a: *const FrElement, b: *const FrElement) {
+    |               ^^^^^^
+
+warning: function `Fr_shl` is never used
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:216:15
+    |
+216 | pub unsafe fn Fr_shl(to: *mut FrElement, a: *const FrElement, b: *const FrElement) {
+    |               ^^^^^^
+
+warning: function `Fr_shr` is never used
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:220:15
+    |
+220 | pub unsafe fn Fr_shr(to: *mut FrElement, a: *const FrElement, b: *const FrElement) {
+    |               ^^^^^^
+
+warning: function `Fr_band` is never used
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:224:15
+    |
+224 | pub unsafe fn Fr_band(to: *mut FrElement, a: *const FrElement, b: *const FrElement) {
+    |               ^^^^^^^
+
+warning: function `Fr_neg` is never used
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:228:15
+    |
+228 | pub unsafe fn Fr_neg(to: *mut FrElement, a: *const FrElement) {
+    |               ^^^^^^
+
+warning: function `Fr_inv` is never used
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:232:15
+    |
+232 | pub unsafe fn Fr_inv(to: *mut FrElement, a: *const FrElement) {
+    |               ^^^^^^
+
+warning: function `Fr_div` is never used
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:236:15
+    |
+236 | pub unsafe fn Fr_div(to: *mut FrElement, a: *const FrElement, b: *const FrElement) {
+    |               ^^^^^^
+
+warning: function `Fr_pow` is never used
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:240:15
+    |
+240 | pub unsafe fn Fr_pow(to: *mut FrElement, a: *const FrElement, b: *const FrElement) {
+    |               ^^^^^^
+
+warning: function `Fr_land` is never used
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:244:15
+    |
+244 | pub unsafe fn Fr_land(to: *mut FrElement, a: *const FrElement, b: *const FrElement) {
+    |               ^^^^^^^
+
+warning: function `Fr_idiv` is never used
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:248:15
+    |
+248 | pub unsafe fn Fr_idiv(to: *mut FrElement, a: *const FrElement, b: *const FrElement) {
+    |               ^^^^^^^
+
+warning: function `bbf` is never used
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:252:15
+    |
+252 | pub unsafe fn bbf(component_name: String, lvarcall: &Vec<FrElement>, destination: *mut FrElement) {
+    |               ^^^
+
+warning: function `Fr_mul` should have a snake case name
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:103:8
+    |
+103 | pub fn Fr_mul(to: *mut FrElement, a: *const FrElement, b: *const FrElement) {
+    |        ^^^^^^ help: convert the identifier to snake case (notice the capitalization): `fr_mul`
+    |
+    = note: `#[warn(non_snake_case)]` on by default
+
+warning: function `Fr_toInt` should have a snake case name
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:158:15
+    |
+158 | pub unsafe fn Fr_toInt(a: *const FrElement) -> i64 {
+    |               ^^^^^^^^ help: convert the identifier to snake case: `fr_to_int`
+
+warning: function `Fr_isTrue` should have a snake case name
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:175:8
+    |
+175 | pub fn Fr_isTrue(a: *mut FrElement) -> bool {
+    |        ^^^^^^^^^ help: convert the identifier to snake case: `fr_is_true`
+
+warning: function `Fr_eq` should have a snake case name
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:188:15
+    |
+188 | pub unsafe fn Fr_eq(to: *mut FrElement, a: *const FrElement, b: *const FrElement) {
+    |               ^^^^^ help: convert the identifier to snake case (notice the capitalization): `fr_eq`
+
+warning: function `Fr_neq` should have a snake case name
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:192:15
+    |
+192 | pub unsafe fn Fr_neq(to: *mut FrElement, a: *const FrElement, b: *const FrElement) {
+    |               ^^^^^^ help: convert the identifier to snake case (notice the capitalization): `fr_neq`
+
+warning: function `Fr_lt` should have a snake case name
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:196:15
+    |
+196 | pub unsafe fn Fr_lt(to: *mut FrElement, a: *const FrElement, b: *const FrElement) {
+    |               ^^^^^ help: convert the identifier to snake case (notice the capitalization): `fr_lt`
+
+warning: function `Fr_gt` should have a snake case name
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:200:15
+    |
+200 | pub unsafe fn Fr_gt(to: *mut FrElement, a: *const FrElement, b: *const FrElement) {
+    |               ^^^^^ help: convert the identifier to snake case (notice the capitalization): `fr_gt`
+
+warning: function `Fr_leq` should have a snake case name
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:204:15
+    |
+204 | pub unsafe fn Fr_leq(to: *mut FrElement, a: *const FrElement, b: *const FrElement) {
+    |               ^^^^^^ help: convert the identifier to snake case (notice the capitalization): `fr_leq`
+
+warning: function `Fr_geq` should have a snake case name
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:208:15
+    |
+208 | pub unsafe fn Fr_geq(to: *mut FrElement, a: *const FrElement, b: *const FrElement) {
+    |               ^^^^^^ help: convert the identifier to snake case (notice the capitalization): `fr_geq`
+
+warning: function `Fr_lor` should have a snake case name
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:212:15
+    |
+212 | pub unsafe fn Fr_lor(to: *mut FrElement, a: *const FrElement, b: *const FrElement) {
+    |               ^^^^^^ help: convert the identifier to snake case (notice the capitalization): `fr_lor`
+
+warning: function `Fr_shl` should have a snake case name
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:216:15
+    |
+216 | pub unsafe fn Fr_shl(to: *mut FrElement, a: *const FrElement, b: *const FrElement) {
+    |               ^^^^^^ help: convert the identifier to snake case (notice the capitalization): `fr_shl`
+
+warning: function `Fr_shr` should have a snake case name
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:220:15
+    |
+220 | pub unsafe fn Fr_shr(to: *mut FrElement, a: *const FrElement, b: *const FrElement) {
+    |               ^^^^^^ help: convert the identifier to snake case (notice the capitalization): `fr_shr`
+
+warning: function `Fr_band` should have a snake case name
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:224:15
+    |
+224 | pub unsafe fn Fr_band(to: *mut FrElement, a: *const FrElement, b: *const FrElement) {
+    |               ^^^^^^^ help: convert the identifier to snake case (notice the capitalization): `fr_band`
+
+warning: function `Fr_neg` should have a snake case name
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:228:15
+    |
+228 | pub unsafe fn Fr_neg(to: *mut FrElement, a: *const FrElement) {
+    |               ^^^^^^ help: convert the identifier to snake case (notice the capitalization): `fr_neg`
+
+warning: function `Fr_inv` should have a snake case name
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:232:15
+    |
+232 | pub unsafe fn Fr_inv(to: *mut FrElement, a: *const FrElement) {
+    |               ^^^^^^ help: convert the identifier to snake case (notice the capitalization): `fr_inv`
+
+warning: function `Fr_div` should have a snake case name
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:236:15
+    |
+236 | pub unsafe fn Fr_div(to: *mut FrElement, a: *const FrElement, b: *const FrElement) {
+    |               ^^^^^^ help: convert the identifier to snake case (notice the capitalization): `fr_div`
+
+warning: function `Fr_pow` should have a snake case name
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:240:15
+    |
+240 | pub unsafe fn Fr_pow(to: *mut FrElement, a: *const FrElement, b: *const FrElement) {
+    |               ^^^^^^ help: convert the identifier to snake case (notice the capitalization): `fr_pow`
+
+warning: function `Fr_land` should have a snake case name
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:244:15
+    |
+244 | pub unsafe fn Fr_land(to: *mut FrElement, a: *const FrElement, b: *const FrElement) {
+    |               ^^^^^^^ help: convert the identifier to snake case (notice the capitalization): `fr_land`
+
+warning: function `Fr_idiv` should have a snake case name
+   --> /Users/ps/scm/github/philsippl/circom-witness-rs/src/field.rs:248:15
+    |
+248 | pub unsafe fn Fr_idiv(to: *mut FrElement, a: *const FrElement, b: *const FrElement) {
+    |               ^^^^^^^ help: convert the identifier to snake case (notice the capitalization): `fr_idiv`
+
+warning: `witness` (lib) generated 53 warnings (run `cargo fix --lib -p witness` to apply 1 suggestion)

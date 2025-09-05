@@ -18,31 +18,16 @@
 */
 pragma circom 2.0.0;
 
-template MultiMux1(n) {
-    signal input c[n][2];  // Constants
-    signal input s;   // Selector
-    signal output out[n];
+include "compconstant.circom";
 
-    for (var i=0; i<n; i++) {
 
-        out[i] <== (c[i][1] - c[i][0])*s + c[i][0];
+template AliasCheck() {
 
-    }
-}
+    signal input in[254];
 
-template Mux1() {
-    var i;
-    signal input c[2];  // Constants
-    signal input s;   // Selector
-    signal output out;
+    component  compConstant = CompConstant(-1);
 
-    component mux = MultiMux1(1);
+    for (var i=0; i<254; i++) in[i] ==> compConstant.in[i];
 
-    for (i=0; i<2; i++) {
-        mux.c[0][i] <== c[i];
-    }
-
-    s ==> mux.s;
-
-    mux.out[0] ==> out;
+    compConstant.out === 0;
 }
